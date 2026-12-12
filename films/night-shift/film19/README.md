@@ -1,6 +1,6 @@
 # The Battle of the Ford
 
-[Night Shift](../) · 19 · 2:24 · 2048 × 1312 · 50 shots · fourth cut
+[Night Shift](../README.md#the-films) · 19 · 2:24 · 2048 × 1312 · 50 shots · fourth cut
 
 Two kings ride to war in their finest clothes. Their elephants knew each other as children.
 

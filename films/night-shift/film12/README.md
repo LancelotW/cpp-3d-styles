@@ -1,6 +1,6 @@
 # Fetch
 
-[Night Shift](../) · 12 · 1:45.5 · 1920 × 1080 · 12 shots · sixth cut
+[Night Shift](../README.md#the-films) · 12 · 1:45.5 · 1920 × 1080 · 12 shots · sixth cut
 
 The doors of the museum have shut for the night. Somebody’s about to let the dog out.
 

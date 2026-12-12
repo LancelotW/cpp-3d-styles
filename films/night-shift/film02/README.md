@@ -1,6 +1,6 @@
 # Automatic
 
-[Night Shift](../) · 02 · 1:57 · 1998 × 1080 · 24 shots · fourth cut
+[Night Shift](../README.md#the-films) · 02 · 1:57 · 1998 × 1080 · 24 shots · fourth cut
 
 A spotless hotel by the park has two new labour-saving devices. They disagree.
 

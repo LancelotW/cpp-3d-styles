@@ -1,6 +1,6 @@
 # Right of Way
 
-[Night Shift](../) · 10 · 1:42 · 2112 × 880 · 29 shots · third cut
+[Night Shift](../README.md#the-films) · 10 · 1:42 · 2112 × 880 · 29 shots · third cut
 
 Two rivals on a wet mountain pass. One of them sees something the other can’t.
 

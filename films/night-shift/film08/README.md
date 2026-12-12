@@ -1,6 +1,6 @@
 # Concerto for Cellophane
 
-[Night Shift](../) · 08 · 0:57.5 · 1800 × 1080 · 17 shots · fifth cut
+[Night Shift](../README.md#the-films) · 08 · 0:57.5 · 1800 × 1080 · 17 shots · fifth cut
 
 The conductor of a very fine orchestra has an unexpected soloist in the royal box.
 

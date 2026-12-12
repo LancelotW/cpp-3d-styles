@@ -107,7 +107,9 @@ class NightShift(unittest.TestCase):
                 guide = (movie.unit / "README.md").read_text(encoding="utf-8")
                 self.assertTrue(guide.startswith("# " + movie.title + "\n"))
                 self.assertIn(f"film{num}/frame.jpg", index)
-                self.assertIn(f"[{num} · {movie.title}](film{num}/)", index)
+                self.assertIn(f"[{num} · {movie.title}](film{num}/README.md)", index)
+                self.assertIn(f"[Shot list](film{num}/README.md#shot-list)", index)
+                self.assertIn("[Night Shift](../README.md#the-films)", guide)
                 self.assertIn(f"[Score]({movie.sound_unit}/render.cpp)", guide)
                 link = re.search(r"\[Download MP4\]\((https://[^)]+)\)", guide).group(1)
                 self.assertIn(f"/releases/download/night-shift-v1.0.0/{num}-", link)
@@ -140,9 +142,13 @@ class NightShift(unittest.TestCase):
             NIGHT.parent / "twelve-steps-from-the-sea",
         ]:
             self.assertEqual((path / "LICENSE").read_bytes(), licence)
-        for path in [NIGHT.parent / "README.md", *NIGHT.rglob("*.md")]:
+        for path in [ROOT / "README.md", NIGHT.parent / "README.md", *NIGHT.rglob("*.md")]:
             text = path.read_text(encoding="utf-8")
             for url in re.findall(r'\]\(([^)]+)\)|<img src="([^"]+)"', text):
-                target = (url[0] or url[1]).split("#")[0]
+                href = url[0] or url[1]
+                if "://" not in href:
+                    # GitHub redirects folder links and drops the fragment.
+                    self.assertNotIn("/#", href, path)
+                target = href.split("#")[0]
                 if target and "://" not in target:
                     self.assertTrue((path.parent / target).exists(), f"{path} -> {target}")
