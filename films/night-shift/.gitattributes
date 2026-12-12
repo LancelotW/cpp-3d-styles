@@ -1,0 +1,4 @@
+# These extensions are C++ headers throughout Night Shift.
+*.h linguist-language=C++
+*.hx linguist-language=C++
+*.inc linguist-language=C++

@@ -1,15 +1,22 @@
-# Film licences
+# Films in C++
 
-The [MIT licence](LICENSE) covers petergpt’s original films in this project. For this grant, “Software” includes the original moving images, frames and soundtracks listed below, as well as the source and documentation in this directory.
+The [630 style studies](https://cpp-3d-styles.petergostev.chatgpt.site/) are six seconds each. These 15 longer films have their own edits, cameras and build instructions. Pick a title to go straight to its source.
 
-| Work | What MIT covers |
+| Project | Where to start |
 | --- | --- |
-| [C++ 3D Styles](https://github.com/petergpt/cpp-3d-styles/releases/tag/v1.0.0) | All 630 style films, 16 alternate takes, the original teaching clips and the viewer demo, including the films distributed in the downloads. |
-| [Twelve Steps from the Sea](twelve-steps-from-the-sea/) | The complete original film, including the rendered picture, score, sound effects and source. |
-| [Parkour](parkour/) | The original C++ render, the clay and linework breakdown, and the source for both versions and the comparison tools. |
+| [Night Shift](night-shift/) · 13 shorts | [Watch the films and browse the source](night-shift/#the-films). Try the [conductor’s turn](night-shift/film08/) with its score or follow [a dog across the edge of a painting](night-shift/film12/passage/CROSSING.md). |
+| [Twelve Steps from the Sea](twelve-steps-from-the-sea/) | Mei looks for a piece of the old Hong Kong shoreline. [Render the night market](twelve-steps-from-the-sea/#render-the-night-market) or explore the [20-shot edit](twelve-steps-from-the-sea/cut.json). |
+| [Parkour](parkour/) | A five-shot study of the WWDC24 sequence. [Compare the full-colour and breakdown renders](parkour/#see-the-difference-in-five-frames) at the same point in each shot. |
 
-You can edit, share and sell these works. When distributing copies or substantial portions under MIT, include the [copyright and permission notice](LICENSE).
+Night Shift shares its [render tools](night-shift/tools/) and [optical finish](night-shift/common/) across the series. The other two projects each build from their own directory. The [style library](../skills/code-to-video-cpp/library/) has a separate numbering system.
 
-Apple’s keynote footage and audio are excluded, including when they appear in a comparison. The licence grants no rights to third-party material, trademarks or a person’s likeness.
+## Licence
 
-The viewer, skill, recipes and style example code remain under [MIT No Attribution](../LICENSE). Existing MIT-0 permissions for previews also remain available.
+The [MIT licence](LICENSE) covers the source and documentation here. For this grant, “Software” also includes the following original works, including copies distributed in GitHub Releases.
+
+- **Night Shift** — all [13 films in this collection](night-shift/#the-films), their rendered images, original scores and sound effects.
+- **Twelve Steps from the Sea** — the complete film, including the rendered picture, score and sound effects.
+- **Parkour** — the C++ picture, the clay and linework breakdown and the original comparison tools.
+- **[C++ 3D Styles](https://github.com/petergpt/cpp-3d-styles/releases/tag/v1.0.0)** — all 630 style films, 16 alternate takes, the original teaching clips and the viewer demo.
+
+Include the [copyright and permission notice](LICENSE) when distributing copies or substantial portions. Apple’s keynote footage and audio are excluded, including when they appear in a comparison. The licence grants no rights to third-party material, trademarks or a person’s likeness.

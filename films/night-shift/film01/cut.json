@@ -1,0 +1,143 @@
+{
+  "title": "Borrowed Light",
+  "size": [
+    1920,
+    960
+  ],
+  "fps": 24,
+  "aac_preroll": 384,
+  "crf": 16.5,
+  "gain": 0,
+  "grade": {
+    "grain": 2.25,
+    "bloom": 0.044,
+    "fall": 0.052,
+    "contrast": 1,
+    "sat": 1,
+    "temp": 0,
+    "black": 0.0012,
+    "soft": 0.065,
+    "ev": 0
+  },
+  "shots": [
+    {
+      "id": "01",
+      "unit": "blackout",
+      "shot": "horizon",
+      "frames": 168,
+      "grain_start": 0
+    },
+    {
+      "id": "02",
+      "unit": "blackout",
+      "shot": "normal",
+      "frames": 120,
+      "grain_start": 168
+    },
+    {
+      "id": "03",
+      "unit": "beacon",
+      "shot": "filament",
+      "frames": 72,
+      "grain_start": 288
+    },
+    {
+      "id": "04",
+      "unit": "blackout",
+      "shot": "abort",
+      "frames": 144,
+      "grain_start": 360
+    },
+    {
+      "id": "05",
+      "unit": "blackout",
+      "shot": "outage",
+      "frames": 120,
+      "grain_start": 504
+    },
+    {
+      "id": "06",
+      "unit": "blackout",
+      "shot": "follow",
+      "frames": 144,
+      "grain_start": 624
+    },
+    {
+      "id": "07",
+      "unit": "blackout",
+      "shot": "lead",
+      "frames": 144,
+      "grain_start": 768
+    },
+    {
+      "id": "08",
+      "unit": "blackout",
+      "shot": "circle",
+      "frames": 120,
+      "grain_start": 912
+    },
+    {
+      "id": "09",
+      "unit": "blackout",
+      "shot": "stream",
+      "frames": 144,
+      "grain_start": 1032
+    },
+    {
+      "id": "10",
+      "unit": "nightcab",
+      "shot": "radio",
+      "frames": 120,
+      "grain_start": 1176
+    },
+    {
+      "id": "11",
+      "unit": "blackout",
+      "shot": "runway",
+      "frames": 192,
+      "grain_start": 1296
+    },
+    {
+      "id": "12",
+      "unit": "blackout",
+      "shot": "inbound",
+      "frames": 144,
+      "grain_start": 1488
+    },
+    {
+      "id": "13",
+      "unit": "blackout",
+      "shot": "land",
+      "frames": 192,
+      "grain_start": 1632
+    },
+    {
+      "id": "14",
+      "unit": "blackout",
+      "shot": "answer",
+      "frames": 144,
+      "grain_start": 1824
+    },
+    {
+      "id": "15",
+      "unit": "blackout",
+      "shot": "wink",
+      "frames": 120,
+      "grain_start": 1968
+    },
+    {
+      "id": "16",
+      "unit": "card",
+      "shot": "title",
+      "frames": 96,
+      "raw": true,
+      "grain_start": 2088
+    }
+  ],
+  "audio_unit": "fuse",
+  "source_folders": [
+    "town",
+    "field",
+    "flight"
+  ]
+}

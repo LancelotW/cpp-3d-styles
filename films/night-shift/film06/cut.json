@@ -1,0 +1,158 @@
+{
+  "title": "Fifty-Seventh",
+  "size": [
+    2000,
+    1000
+  ],
+  "fps": 24,
+  "crf": 16.5,
+  "shots": [
+    {
+      "id": "01",
+      "unit": "stadium",
+      "shot": "full",
+      "frames": 120,
+      "raw": true,
+      "layers": [
+        "paper"
+      ],
+      "grain_start": 0
+    },
+    {
+      "id": "02",
+      "unit": "press",
+      "shot": "event",
+      "frames": 96,
+      "raw": true,
+      "layers": [
+        "paper"
+      ],
+      "grain_start": 120
+    },
+    {
+      "id": "03",
+      "unit": "stadium",
+      "shot": "leaving",
+      "frames": 192,
+      "raw": true,
+      "layers": [
+        "paper"
+      ],
+      "grain_start": 216
+    },
+    {
+      "id": "04",
+      "unit": "press",
+      "shot": "hour",
+      "frames": 120,
+      "raw": true,
+      "layers": [
+        "paper"
+      ],
+      "grain_start": 408
+    },
+    {
+      "id": "05",
+      "unit": "stride",
+      "shot": "road",
+      "frames": 192,
+      "raw": true,
+      "layers": [
+        "paper"
+      ],
+      "grain_start": 528
+    },
+    {
+      "id": "06",
+      "unit": "stadium",
+      "shot": "gauze",
+      "frames": 144,
+      "raw": true,
+      "layers": [
+        "paper"
+      ],
+      "grain_start": 720
+    },
+    {
+      "id": "07",
+      "unit": "stride",
+      "shot": "wall",
+      "frames": 168,
+      "raw": true,
+      "layers": [
+        "paper"
+      ],
+      "grain_start": 864
+    },
+    {
+      "id": "08",
+      "unit": "stride",
+      "shot": "climb",
+      "frames": 192,
+      "raw": true,
+      "layers": [
+        "paper"
+      ],
+      "grain_start": 1032
+    },
+    {
+      "id": "09",
+      "unit": "stride",
+      "shot": "gate",
+      "frames": 168,
+      "raw": true,
+      "layers": [
+        "paper"
+      ],
+      "grain_start": 1224
+    },
+    {
+      "id": "10",
+      "unit": "stride",
+      "shot": "far",
+      "frames": 240,
+      "raw": true,
+      "layers": [
+        "paper"
+      ],
+      "grain_start": 1392
+    },
+    {
+      "id": "11",
+      "unit": "stride",
+      "shot": "lift",
+      "frames": 192,
+      "raw": true,
+      "layers": [
+        "paper"
+      ],
+      "grain_start": 1632
+    },
+    {
+      "id": "12",
+      "unit": "stride",
+      "shot": "finish",
+      "frames": 216,
+      "raw": true,
+      "layers": [
+        "paper"
+      ],
+      "grain_start": 1824
+    },
+    {
+      "id": "13",
+      "unit": "press",
+      "shot": "order",
+      "frames": 264,
+      "raw": true,
+      "layers": [
+        "paper"
+      ],
+      "grain_start": 2040
+    }
+  ],
+  "include": [
+    "stride/actor/footfalls.csv"
+  ],
+  "audio_unit": "heart"
+}

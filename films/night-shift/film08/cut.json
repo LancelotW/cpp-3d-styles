@@ -1,0 +1,171 @@
+{
+  "title": "Concerto for Cellophane",
+  "size": [
+    1800,
+    1080
+  ],
+  "fps": 24,
+  "aac_preroll": 704,
+  "crf": 16.5,
+  "grade": {
+    "grain": 2.42,
+    "temp": 0.012,
+    "bloom": 0.041,
+    "soft": 0.058,
+    "fall": 0.077
+  },
+  "shots": [
+    {
+      "id": "01",
+      "unit": "stage",
+      "shot": "overture",
+      "frames": 144,
+      "grain_start": 0
+    },
+    {
+      "id": "02",
+      "unit": "spotlight",
+      "shot": "offence",
+      "frames": 54,
+      "grain_start": 144,
+      "total": 96,
+      "start": 0
+    },
+    {
+      "id": "03",
+      "unit": "stage",
+      "shot": "ear",
+      "frames": 48,
+      "grain_start": 288,
+      "total": 96,
+      "start": 48
+    },
+    {
+      "id": "04",
+      "unit": "spotlight",
+      "shot": "chance",
+      "frames": 84,
+      "grain_start": 336,
+      "total": 96,
+      "start": 0
+    },
+    {
+      "id": "05",
+      "unit": "queen",
+      "shot": "volte",
+      "frames": 96,
+      "grain_start": 432,
+      "total": 96,
+      "start": 0
+    },
+    {
+      "id": "07",
+      "unit": "stage",
+      "shot": "decision",
+      "frames": 66,
+      "grain_start": 702,
+      "total": 144,
+      "start": 78
+    },
+    {
+      "id": "08",
+      "unit": "queen",
+      "shot": "who",
+      "frames": 84,
+      "grain_start": 768,
+      "total": 96,
+      "start": 0
+    },
+    {
+      "id": "09",
+      "unit": "stage",
+      "shot": "upbeat",
+      "frames": 96,
+      "grain_start": 864
+    },
+    {
+      "id": "100",
+      "unit": "spotlight",
+      "shot": "solo",
+      "frames": 78,
+      "grain_start": 960,
+      "total": 144,
+      "start": 0
+    },
+    {
+      "id": "101",
+      "unit": "queen",
+      "shot": "solo",
+      "frames": 30,
+      "grain_start": 1038,
+      "total": 144,
+      "start": 78
+    },
+    {
+      "id": "102",
+      "unit": "spotlight",
+      "shot": "solo",
+      "frames": 36,
+      "grain_start": 1068,
+      "total": 144,
+      "start": 108
+    },
+    {
+      "id": "11",
+      "unit": "stage",
+      "shot": "brio",
+      "frames": 96,
+      "grain_start": 1104
+    },
+    {
+      "id": "12",
+      "unit": "spotlight",
+      "shot": "release",
+      "frames": 120,
+      "grain_start": 1200
+    },
+    {
+      "id": "13",
+      "unit": "stage",
+      "shot": "curtain",
+      "frames": 90,
+      "grain_start": 1320,
+      "total": 144,
+      "start": 0
+    },
+    {
+      "id": "14",
+      "unit": "crisps",
+      "shot": "encore",
+      "frames": 90,
+      "grain_start": 1470,
+      "total": 96,
+      "start": 6
+    },
+    {
+      "id": "15",
+      "unit": "stage",
+      "shot": "defeat",
+      "frames": 72,
+      "grain_start": 1560
+    },
+    {
+      "id": "16",
+      "unit": "fin",
+      "shot": "title",
+      "frames": 96,
+      "grain_start": 1632
+    }
+  ],
+  "audio_unit": "silk",
+  "include": [
+    "CUT.md",
+    "stage/maestro/check.sh",
+    "ACTING.md"
+  ],
+  "source_folders": [
+    "box",
+    "sound",
+    "dub"
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "title": "Whale Fall",
+  "size": [
+    1824,
+    1200
+  ],
+  "fps": 24,
+  "crf": 16.5,
+  "grade": {
+    "grain": 1.74,
+    "bloom": 0.046,
+    "soft": 0.038,
+    "fall": 0.038
+  },
+  "shots": [
+    {
+      "id": "01",
+      "unit": "blue",
+      "shot": "markings",
+      "frames": 192,
+      "grain_start": 0
+    },
+    {
+      "id": "02",
+      "unit": "blue",
+      "shot": "still",
+      "frames": 216,
+      "grain_start": 192
+    },
+    {
+      "id": "02b",
+      "unit": "breath",
+      "shot": "vigil",
+      "frames": 240
+    },
+    {
+      "id": "03",
+      "unit": "blue",
+      "shot": "below",
+      "frames": 288,
+      "grain_start": 408
+    },
+    {
+      "id": "04",
+      "unit": "blue",
+      "shot": "weight",
+      "frames": 240,
+      "grain_start": 696
+    },
+    {
+      "id": "05",
+      "unit": "blue",
+      "shot": "veil",
+      "frames": 264,
+      "grain_start": 936
+    },
+    {
+      "id": "06",
+      "unit": "dark",
+      "shot": "touch",
+      "frames": 264,
+      "grain_start": 1200
+    },
+    {
+      "id": "07",
+      "unit": "dark",
+      "shot": "scent",
+      "frames": 216,
+      "layers": [
+        "pressure"
+      ],
+      "grain_start": 1464
+    },
+    {
+      "id": "08",
+      "unit": "dark",
+      "shot": "mouth",
+      "frames": 216,
+      "grain_start": 1680
+    },
+    {
+      "id": "09",
+      "unit": "dark",
+      "shot": "pulse",
+      "frames": 192,
+      "grain_start": 1896
+    },
+    {
+      "id": "10",
+      "unit": "dark",
+      "shot": "winter",
+      "frames": 312,
+      "layers": [
+        "pressure"
+      ],
+      "grain_start": 2088
+    },
+    {
+      "id": "11",
+      "unit": "dark",
+      "shot": "vault",
+      "frames": 240,
+      "layers": [
+        "pressure"
+      ],
+      "grain_start": 2400
+    },
+    {
+      "id": "12",
+      "unit": "gill",
+      "shot": "bloom",
+      "frames": 240,
+      "grain_start": 2640
+    },
+    {
+      "id": "13",
+      "unit": "gill",
+      "shot": "breathe",
+      "frames": 288,
+      "grain_start": 2880
+    },
+    {
+      "id": "14",
+      "unit": "gill",
+      "shot": "drift",
+      "frames": 216,
+      "grain_start": 3168
+    },
+    {
+      "id": "15",
+      "unit": "dark",
+      "shot": "parish",
+      "frames": 240,
+      "grain_start": 3384
+    },
+    {
+      "id": "16",
+      "unit": "dark",
+      "shot": "city",
+      "frames": 240,
+      "grain_start": 3624
+    },
+    {
+      "id": "17",
+      "unit": "blue",
+      "shot": "breath",
+      "frames": 408,
+      "grain_start": 3864
+    },
+    {
+      "id": "18",
+      "unit": "pressure",
+      "shot": "last",
+      "frames": 192,
+      "grain_start": 4272
+    }
+  ],
+  "audio_unit": "dub"
+}

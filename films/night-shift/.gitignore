@@ -1,0 +1,33 @@
+# Prints and local checks
+/work/
+/cinema/
+*.m4a
+*.wav
+*.f32
+*.rgb
+*.mp4
+*-render.txt
+*-loudness.txt
+*-source.json
+/film19/revel/cues.csv
+
+# Compiled cameras and temporary geometry
+render
+render.new
+render-*
+render.tmp
+render.*.tmp
+new-render
+.render-*
+.build.*
+.build-*
+.awake-*/
+.footprints.*/
+.edition-*
+.audit-*
+.objects/
+*.o
+*.o.tmp
+*.d
+.ash/
+.study/

@@ -1,0 +1,196 @@
+{
+  "title": "Automatic",
+  "size": [
+    1998,
+    1080
+  ],
+  "fps": 24,
+  "crf": 16.5,
+  "grade": {
+    "grain": 2.15,
+    "bloom": 0.026,
+    "fall": 0.058,
+    "temp": 0.09,
+    "soft": 0.059
+  },
+  "shots": [
+    {
+      "id": "01",
+      "unit": "lobby",
+      "shot": "polish",
+      "frames": 168,
+      "grain_start": 0
+    },
+    {
+      "id": "02",
+      "unit": "lobby",
+      "shot": "visitor",
+      "frames": 144,
+      "grain_start": 168
+    },
+    {
+      "id": "03",
+      "unit": "lobby",
+      "shot": "notice",
+      "frames": 96,
+      "grain_start": 312
+    },
+    {
+      "id": "04",
+      "unit": "lobby",
+      "shot": "catch",
+      "frames": 240,
+      "grain_start": 408
+    },
+    {
+      "id": "05",
+      "unit": "lobby",
+      "shot": "collect",
+      "frames": 168,
+      "grain_start": 648
+    },
+    {
+      "id": "06",
+      "unit": "lobby",
+      "shot": "again",
+      "frames": 168,
+      "grain_start": 816
+    },
+    {
+      "id": "07",
+      "unit": "lobby",
+      "shot": "reach",
+      "frames": 144,
+      "grain_start": 984
+    },
+    {
+      "id": "08",
+      "unit": "lobby",
+      "shot": "gust",
+      "frames": 216,
+      "grain_start": 1128
+    },
+    {
+      "id": "09",
+      "unit": "lobby",
+      "shot": "resign",
+      "frames": 30,
+      "grain_start": 1344,
+      "total": 192,
+      "start": 0
+    },
+    {
+      "id": "09a",
+      "unit": "effort",
+      "shot": "cough",
+      "frames": 54,
+      "grain_start": 13200
+    },
+    {
+      "id": "09b",
+      "unit": "effort",
+      "shot": "attack",
+      "frames": 96,
+      "grain_start": 13357
+    },
+    {
+      "id": "09c",
+      "unit": "effort",
+      "shot": "one",
+      "frames": 48,
+      "grain_start": 13514
+    },
+    {
+      "id": "09d",
+      "unit": "effort",
+      "shot": "dismay",
+      "frames": 42,
+      "grain_start": 13671
+    },
+    {
+      "id": "09e",
+      "unit": "effort",
+      "shot": "resign",
+      "frames": 114,
+      "grain_start": 1422,
+      "total": 192,
+      "start": 78
+    },
+    {
+      "id": "10",
+      "unit": "lobby",
+      "shot": "escape",
+      "frames": 144,
+      "grain_start": 1536
+    },
+    {
+      "id": "11",
+      "unit": "lobby",
+      "shot": "passenger",
+      "frames": 120,
+      "grain_start": 1680
+    },
+    {
+      "id": "11s0",
+      "unit": "sun",
+      "shot": "glint",
+      "frames": 96,
+      "grain_start": 24840
+    },
+    {
+      "id": "11s1",
+      "unit": "sun",
+      "shot": "purpose",
+      "frames": 72,
+      "grain_start": 25008
+    },
+    {
+      "id": "11s2",
+      "unit": "sun",
+      "shot": "start",
+      "frames": 72,
+      "grain_start": 25176
+    },
+    {
+      "id": "11s3",
+      "unit": "sun",
+      "shot": "overtime",
+      "frames": 120,
+      "grain_start": 25344
+    },
+    {
+      "id": "11b",
+      "unit": "tessera",
+      "shot": "place",
+      "frames": 96,
+      "grain_start": 1872
+    },
+    {
+      "id": "11c",
+      "unit": "tessera",
+      "shot": "carpet",
+      "frames": 168,
+      "grain_start": 1968
+    },
+    {
+      "id": "11d",
+      "unit": "tessera",
+      "shot": "inspection",
+      "frames": 120,
+      "grain_start": 2136
+    },
+    {
+      "id": "12",
+      "unit": "card",
+      "shot": "title",
+      "frames": 72,
+      "raw": true,
+      "grain_start": 1800
+    }
+  ],
+  "audio_unit": "pulse",
+  "source_folders": [
+    "sound",
+    "dub"
+  ]
+}

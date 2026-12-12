@@ -1,5 +1,9 @@
 # C++ 3D Styles
 
+For an existing film, start with the [film index](films/README.md). The 630 numbered styles and the longer films have separate numbering.
+
+For [Night Shift](films/night-shift/README.md), work in `films/night-shift`. Run `python3 tools/studio.py --list` to find a film and `python3 tools/studio.py 08 --list` for its shots. Substitute the requested film number. Keep the original shot IDs, including leading zeros and letters. Build only the shot you need with `python3 tools/studio.py 08 --preview 07`. Keep the shared `common` and `tools` folders alongside the film directories.
+
 For the Hong Kong short [Twelve Steps from the Sea](films/twelve-steps-from-the-sea/README.md), start in that directory. Run `python3 tools/preview.py --list` and open only the shot you need.
 
 For [Parkour](films/parkour/README.md), start in that directory. Run `python3 tools/print.py --list` for shot ranges. The C++ picture and breakdown build offline. The optional stacked comparison requires a matching local reference supplied by the user. Keep source footage, sound and output files out of Git.

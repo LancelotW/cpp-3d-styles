@@ -1,0 +1,206 @@
+{
+  "title": "Right of Way",
+  "size": [
+    2112,
+    880
+  ],
+  "fps": 24,
+  "aac_preroll": 768,
+  "crf": 16.5,
+  "grade": {
+    "grain": 1.76,
+    "fall": 0.04,
+    "bloom": 0.049,
+    "soft": 0.037,
+    "temp": -0.038
+  },
+  "shots": [
+    {
+      "id": "01",
+      "unit": "pass",
+      "shot": "pursuit",
+      "frames": 144,
+      "grain_start": 0
+    },
+    {
+      "id": "02",
+      "unit": "pass",
+      "shot": "bridges",
+      "frames": 120,
+      "grain_start": 144
+    },
+    {
+      "id": "03",
+      "unit": "pass",
+      "shot": "rubber",
+      "frames": 72,
+      "grain_start": 264
+    },
+    {
+      "id": "04",
+      "unit": "pass",
+      "shot": "pines",
+      "frames": 144,
+      "grain_start": 336
+    },
+    {
+      "id": "05",
+      "unit": "pass",
+      "shot": "boxing",
+      "frames": 120,
+      "grain_start": 480
+    },
+    {
+      "id": "06",
+      "unit": "pass",
+      "shot": "breath",
+      "frames": 72,
+      "grain_start": 600
+    },
+    {
+      "id": "07",
+      "unit": "pass",
+      "shot": "bend",
+      "frames": 168,
+      "grain_start": 672
+    },
+    {
+      "id": "08",
+      "unit": "pass",
+      "shot": "slit",
+      "frames": 96,
+      "grain_start": 840
+    },
+    {
+      "id": "09",
+      "unit": "pass",
+      "shot": "door",
+      "frames": 72,
+      "grain_start": 936
+    },
+    {
+      "id": "10",
+      "unit": "pass",
+      "shot": "inches",
+      "frames": 48,
+      "grain_start": 1008
+    },
+    {
+      "id": "11",
+      "unit": "pass",
+      "shot": "outside",
+      "frames": 144,
+      "grain_start": 1056
+    },
+    {
+      "id": "B01",
+      "unit": "intercept",
+      "shot": "prize",
+      "frames": 24
+    },
+    {
+      "id": "B02",
+      "unit": "intercept",
+      "shot": "discover",
+      "frames": 24
+    },
+    {
+      "id": "B03",
+      "unit": "intercept",
+      "shot": "pin",
+      "frames": 30
+    },
+    {
+      "id": "B04",
+      "unit": "intercept",
+      "shot": "warn",
+      "frames": 18
+    },
+    {
+      "id": "B05",
+      "unit": "intercept",
+      "shot": "blind",
+      "frames": 24
+    },
+    {
+      "id": "B06",
+      "unit": "intercept",
+      "shot": "glass",
+      "frames": 24
+    },
+    {
+      "id": "B07",
+      "unit": "intercept",
+      "shot": "target",
+      "frames": 18
+    },
+    {
+      "id": "B08",
+      "unit": "intercept",
+      "shot": "barrage",
+      "frames": 54
+    },
+    {
+      "id": "B09",
+      "unit": "intercept",
+      "shot": "doorway",
+      "frames": 24
+    },
+    {
+      "id": "B10",
+      "unit": "intercept",
+      "shot": "broadside",
+      "frames": 24
+    },
+    {
+      "id": "B11",
+      "unit": "intercept",
+      "shot": "space",
+      "frames": 24
+    },
+    {
+      "id": "B12",
+      "unit": "intercept",
+      "shot": "shelter",
+      "frames": 96
+    },
+    {
+      "id": "B13",
+      "unit": "intercept",
+      "shot": "reverse",
+      "frames": 72
+    },
+    {
+      "id": "B14",
+      "unit": "intercept",
+      "shot": "jump",
+      "frames": 96
+    },
+    {
+      "id": "B15",
+      "unit": "intercept",
+      "shot": "gate",
+      "frames": 120
+    },
+    {
+      "id": "B16",
+      "unit": "intercept",
+      "shot": "pilgrims",
+      "frames": 192
+    },
+    {
+      "id": "B17",
+      "unit": "intercept",
+      "shot": "goodnight",
+      "frames": 240
+    },
+    {
+      "id": "19",
+      "unit": "light",
+      "shot": "last",
+      "frames": 144,
+      "grain_start": 2208
+    }
+  ],
+  "audio_unit": "dub"
+}

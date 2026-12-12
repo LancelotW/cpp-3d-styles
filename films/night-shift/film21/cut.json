@@ -1,0 +1,286 @@
+{
+  "title": "The Flying Bellinis",
+  "size": [
+    2076,
+    1080
+  ],
+  "fps": 24,
+  "crf": 16.35,
+  "tagging": "bt709",
+  "include": [
+    "TOGETHER.md",
+    "WEIGHT.md"
+  ],
+  "grade": {
+    "grain": 2.41,
+    "soft": 0.071,
+    "bloom": 0.032,
+    "fall": 0.064,
+    "temp": 0.006
+  },
+  "shots": [
+    {
+      "id": "01",
+      "unit": "hamper",
+      "shot": "programme",
+      "frames": 72
+    },
+    {
+      "id": "02",
+      "unit": "nuoto",
+      "shot": "lido",
+      "frames": 48,
+      "total": 96
+    },
+    {
+      "id": "02b",
+      "unit": "nuoto",
+      "shot": "lido",
+      "start": 48,
+      "frames": 48,
+      "total": 96
+    },
+    {
+      "id": "03",
+      "unit": "nuoto",
+      "shot": "swan",
+      "frames": 96
+    },
+    {
+      "id": "04",
+      "unit": "nuoto",
+      "shot": "deep",
+      "frames": 54
+    },
+    {
+      "id": "05",
+      "unit": "nuoto",
+      "shot": "rosso",
+      "frames": 108
+    },
+    {
+      "id": "06",
+      "unit": "nuoto",
+      "shot": "pike",
+      "frames": 96
+    },
+    {
+      "id": "07",
+      "unit": "nuoto",
+      "shot": "oro",
+      "frames": 108
+    },
+    {
+      "id": "08",
+      "unit": "hamper",
+      "shot": "last",
+      "frames": 48
+    },
+    {
+      "id": "09",
+      "unit": "nuoto",
+      "shot": "climb",
+      "frames": 120
+    },
+    {
+      "id": "10",
+      "unit": "nuoto",
+      "shot": "walk",
+      "frames": 96
+    },
+    {
+      "id": "11",
+      "unit": "nuoto",
+      "shot": "toes",
+      "frames": 60
+    },
+    {
+      "id": "12",
+      "unit": "nuoto",
+      "shot": "milo",
+      "frames": 96
+    },
+    {
+      "id": "13",
+      "unit": "nuoto",
+      "shot": "ready",
+      "frames": 66
+    },
+    {
+      "id": "14",
+      "unit": "nuoto",
+      "shot": "reverse",
+      "frames": 72
+    },
+    {
+      "id": "15",
+      "unit": "nuoto",
+      "shot": "salt",
+      "frames": 36
+    },
+    {
+      "id": "16",
+      "unit": "nuoto",
+      "shot": "withdraw",
+      "frames": 78
+    },
+    {
+      "id": "17",
+      "unit": "nuoto",
+      "shot": "arithmetic",
+      "frames": 90
+    },
+    {
+      "id": "18",
+      "unit": "nuoto",
+      "shot": "run",
+      "frames": 84
+    },
+    {
+      "id": "19",
+      "unit": "nuoto",
+      "shot": "rules",
+      "frames": 48
+    },
+    {
+      "id": "20",
+      "unit": "nuoto",
+      "shot": "gait",
+      "frames": 72
+    },
+    {
+      "id": "21",
+      "unit": "nuoto",
+      "shot": "patent2",
+      "frames": 42
+    },
+    {
+      "id": "22",
+      "unit": "nuoto",
+      "shot": "band",
+      "frames": 72
+    },
+    {
+      "id": "23",
+      "unit": "nuoto",
+      "shot": "cabin",
+      "frames": 48
+    },
+    {
+      "id": "24",
+      "unit": "nuoto",
+      "shot": "rung",
+      "frames": 54
+    },
+    {
+      "id": "25",
+      "unit": "nuoto",
+      "shot": "company",
+      "frames": 36
+    },
+    {
+      "id": "26",
+      "unit": "nuoto",
+      "shot": "costume",
+      "frames": 96
+    },
+    {
+      "id": "28",
+      "unit": "nuoto",
+      "shot": "giggles",
+      "frames": 60
+    },
+    {
+      "id": "29",
+      "unit": "nuoto",
+      "shot": "courage",
+      "frames": 42
+    },
+    {
+      "id": "30",
+      "unit": "nuoto",
+      "shot": "drop",
+      "frames": 33
+    },
+    {
+      "id": "31",
+      "unit": "nuoto",
+      "shot": "knock",
+      "frames": 57
+    },
+    {
+      "id": "32",
+      "unit": "exchange",
+      "shot": "exchange",
+      "frames": 72
+    },
+    {
+      "id": "33",
+      "unit": "nuoto",
+      "shot": "fingers",
+      "frames": 48
+    },
+    {
+      "id": "34",
+      "unit": "nuoto",
+      "shot": "count",
+      "frames": 72
+    },
+    {
+      "id": "35",
+      "unit": "nuoto",
+      "shot": "tandem",
+      "frames": 30
+    },
+    {
+      "id": "36b",
+      "unit": "nuoto",
+      "shot": "two",
+      "frames": 30
+    },
+    {
+      "id": "37",
+      "unit": "recovery",
+      "shot": "foam",
+      "frames": 48
+    },
+    {
+      "id": "38",
+      "unit": "nuoto",
+      "shot": "air",
+      "frames": 72
+    },
+    {
+      "id": "39",
+      "unit": "nuoto",
+      "shot": "sentinels",
+      "frames": 48
+    },
+    {
+      "id": "40",
+      "unit": "nuoto",
+      "shot": "match",
+      "frames": 120
+    },
+    {
+      "id": "41",
+      "unit": "nuoto",
+      "shot": "tuck",
+      "frames": 72
+    },
+    {
+      "id": "42",
+      "unit": "nuoto",
+      "shot": "family",
+      "frames": 60
+    },
+    {
+      "id": "27",
+      "unit": "hamper",
+      "shot": "fine",
+      "frames": 72,
+      "grain_start": 2232
+    }
+  ],
+  "audio_unit": "duetto"
+}

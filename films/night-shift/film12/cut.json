@@ -1,0 +1,126 @@
+{
+  "title": "Fetch",
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 24,
+  "aac_preroll": 704,
+  "crf": 16.5,
+  "source_folders": [
+    "dog",
+    "salon",
+    "arras",
+    "garden",
+    "red",
+    "sea",
+    "clean"
+  ],
+  "grade": {
+    "grain": 1.88,
+    "soft": 0.042,
+    "fall": 0.041,
+    "bloom": 0.021
+  },
+  "shots": [
+    {
+      "id": "01",
+      "unit": "salon",
+      "shot": "closing",
+      "frames": 37,
+      "grain_start": 129,
+      "total": 216,
+      "start": 129
+    },
+    {
+      "id": "01b",
+      "unit": "salon",
+      "shot": "closing",
+      "frames": 23,
+      "grain_start": 193,
+      "total": 216,
+      "start": 193
+    },
+    {
+      "id": "02",
+      "unit": "hound",
+      "shot": "freedom",
+      "frames": 168,
+      "grain_start": 264,
+      "total": 216,
+      "start": 48
+    },
+    {
+      "id": "03",
+      "unit": "hound",
+      "shot": "fray",
+      "frames": 384,
+      "grain_start": 432
+    },
+    {
+      "id": "04",
+      "unit": "hound",
+      "shot": "stairs",
+      "frames": 384,
+      "grain_start": 816
+    },
+    {
+      "id": "05",
+      "unit": "hound",
+      "shot": "axis",
+      "frames": 384,
+      "grain_start": 1200
+    },
+    {
+      "id": "06",
+      "unit": "hound",
+      "shot": "wave",
+      "frames": 359,
+      "grain_start": 1584,
+      "total": 480,
+      "start": 0
+    },
+    {
+      "id": "06b",
+      "unit": "passage",
+      "shot": "crossing",
+      "frames": 121,
+      "total": 480,
+      "start": 359,
+      "grain_start": 1943
+    },
+    {
+      "id": "07",
+      "unit": "hound",
+      "shot": "return",
+      "frames": 240,
+      "grain_start": 2064
+    },
+    {
+      "id": "08",
+      "unit": "again",
+      "shot": "morning",
+      "frames": 144,
+      "grain_start": 2304
+    },
+    {
+      "id": "09",
+      "unit": "again",
+      "shot": "enough",
+      "frames": 192,
+      "grain_start": 2448
+    },
+    {
+      "id": "10",
+      "unit": "glass",
+      "shot": "epilogue",
+      "frames": 96,
+      "grain_start": 2640
+    }
+  ],
+  "audio_unit": "hush",
+  "include": [
+    "passage/CROSSING.md",
+    "hush/CUT.md"
+  ]
+}

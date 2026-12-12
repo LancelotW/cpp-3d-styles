@@ -1,0 +1,129 @@
+{
+  "title": "Bread",
+  "size": [
+    1998,
+    1080
+  ],
+  "fps": 24,
+  "aac_preroll": 640,
+  "crf": 16.5,
+  "grade": {
+    "grain": 2.34,
+    "soft": 0.069,
+    "bloom": 0.043,
+    "fall": 0.061,
+    "temp": 0.008
+  },
+  "shots": [
+    {
+      "id": "01",
+      "unit": "bakery",
+      "shot": "stamp",
+      "frames": 168,
+      "grain_start": 0
+    },
+    {
+      "id": "02",
+      "unit": "bay",
+      "shot": "coast",
+      "frames": 192,
+      "layers": [
+        "credit"
+      ],
+      "grain_start": 168
+    },
+    {
+      "id": "03",
+      "unit": "bakery",
+      "shot": "oven",
+      "frames": 216,
+      "grain_start": 360
+    },
+    {
+      "id": "04",
+      "unit": "bay",
+      "shot": "terrace",
+      "frames": 168,
+      "grain_start": 576
+    },
+    {
+      "id": "05",
+      "unit": "bakery",
+      "shot": "hearth",
+      "frames": 216,
+      "grain_start": 744
+    },
+    {
+      "id": "06",
+      "unit": "bakery",
+      "shot": "table",
+      "frames": 168,
+      "grain_start": 960
+    },
+    {
+      "id": "07",
+      "unit": "caldera",
+      "shot": "tree",
+      "frames": 240,
+      "grain_start": 1128
+    },
+    {
+      "id": "08r",
+      "unit": "caldera",
+      "shot": "run",
+      "frames": 192,
+      "grain_start": 1368
+    },
+    {
+      "id": "09",
+      "unit": "fallout",
+      "shot": "tremor",
+      "frames": 144,
+      "grain_start": 1560
+    },
+    {
+      "id": "10",
+      "unit": "caldera",
+      "shot": "surge",
+      "frames": 216,
+      "grain_start": 1704
+    },
+    {
+      "id": "11",
+      "unit": "fallout",
+      "shot": "blast",
+      "frames": 120,
+      "grain_start": 1920
+    },
+    {
+      "id": "12a",
+      "unit": "veil",
+      "shot": "absence",
+      "frames": 48,
+      "grain_start": 2040,
+      "grade": {
+        "grain": 0.67,
+        "black": 0,
+        "bloom": 0
+      }
+    },
+    {
+      "id": "13a",
+      "unit": "napoli",
+      "shot": "naples",
+      "frames": 216,
+      "grain_start": 2088
+    },
+    {
+      "id": "14a",
+      "unit": "napoli",
+      "shot": "label",
+      "frames": 120,
+      "grain_start": 2304
+    }
+  ],
+  "audio_unit": "footsteps",
+  "source_folders": [
+    "column"
+  ]
+}

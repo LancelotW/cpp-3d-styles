@@ -1,0 +1,152 @@
+{
+  "title": "A Room of One’s Own",
+  "size": [
+    2016,
+    864
+  ],
+  "fps": 24,
+  "crf": 16.5,
+  "file": "A Room of One’s Own",
+  "grade": {
+    "grain": 1.65,
+    "bloom": 0.035,
+    "fall": 0.025,
+    "soft": 0.049
+  },
+  "shots": [
+    {
+      "id": "010",
+      "unit": "run",
+      "shot": "naked",
+      "frames": 120,
+      "grain_start": 4760
+    },
+    {
+      "id": "011",
+      "unit": "run",
+      "shot": "scramble",
+      "frames": 144,
+      "grain_start": 4928
+    },
+    {
+      "id": "012",
+      "unit": "run",
+      "shot": "found",
+      "frames": 120,
+      "grain_start": 5096
+    },
+    {
+      "id": "02",
+      "unit": "wash",
+      "shot": "beach",
+      "frames": 144,
+      "grain_start": 192
+    },
+    {
+      "id": "03",
+      "unit": "wash",
+      "shot": "windfall",
+      "frames": 144,
+      "grain_start": 336
+    },
+    {
+      "id": "04",
+      "unit": "borrow",
+      "shot": "tooBig",
+      "frames": 192,
+      "grain_start": 480
+    },
+    {
+      "id": "05",
+      "unit": "borrow",
+      "shot": "landlord",
+      "frames": 144,
+      "grain_start": 672
+    },
+    {
+      "id": "06",
+      "unit": "borrow",
+      "shot": "queue",
+      "frames": 168,
+      "grain_start": 816
+    },
+    {
+      "id": "07",
+      "unit": "borrow",
+      "shot": "first",
+      "frames": 168,
+      "grain_start": 984
+    },
+    {
+      "id": "08",
+      "unit": "borrow",
+      "shot": "chain",
+      "frames": 240,
+      "grain_start": 1152
+    },
+    {
+      "id": "09",
+      "unit": "thief",
+      "shot": "fits",
+      "frames": 144,
+      "grain_start": 1392
+    },
+    {
+      "id": "10",
+      "unit": "gift",
+      "shot": "notice",
+      "frames": 108,
+      "grain_start": 8210
+    },
+    {
+      "id": "11",
+      "unit": "gift",
+      "shot": "return",
+      "frames": 72,
+      "grain_start": 8376
+    },
+    {
+      "id": "12",
+      "unit": "gift",
+      "shot": "heave",
+      "frames": 66,
+      "grain_start": 8542
+    },
+    {
+      "id": "13",
+      "unit": "gift",
+      "shot": "shield",
+      "frames": 48,
+      "grain_start": 8708
+    },
+    {
+      "id": "14",
+      "unit": "gift",
+      "shot": "listen",
+      "frames": 96,
+      "grain_start": 8874
+    },
+    {
+      "id": "15",
+      "unit": "gift",
+      "shot": "touch",
+      "frames": 90,
+      "grain_start": 9040
+    },
+    {
+      "id": "16",
+      "unit": "gift",
+      "shot": "together",
+      "frames": 144,
+      "grain_start": 9206
+    }
+  ],
+  "audio_unit": "cove",
+  "source_folders": [
+    "shore",
+    "thief"
+  ],
+  "include": [
+    "cove/locate.sh"
+  ]
+}

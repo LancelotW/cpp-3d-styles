@@ -1,0 +1,178 @@
+{
+  "title": "The Trespasser",
+  "size": [
+    1998,
+    1080
+  ],
+  "fps": 24,
+  "aac_preroll": 512,
+  "crf": 16.5,
+  "grade": {
+    "grain": 1.33,
+    "soft": 0.007,
+    "fall": 0.005,
+    "bloom": 0.002,
+    "temp": 0.0
+  },
+  "shots": [
+    {
+      "id": "01",
+      "unit": "report",
+      "shot": "address",
+      "frames": 156
+    },
+    {
+      "id": "02",
+      "unit": "gazette",
+      "shot": "shoes",
+      "frames": 108
+    },
+    {
+      "id": "03",
+      "unit": "gazette",
+      "shot": "reveal",
+      "frames": 168
+    },
+    {
+      "id": "04",
+      "unit": "report",
+      "shot": "order",
+      "frames": 84
+    },
+    {
+      "id": "05",
+      "unit": "beat",
+      "shot": "beckon",
+      "frames": 108
+    },
+    {
+      "id": "06",
+      "unit": "beat",
+      "shot": "reach",
+      "frames": 168
+    },
+    {
+      "id": "07",
+      "unit": "beat",
+      "shot": "return",
+      "frames": 96
+    },
+    {
+      "id": "08",
+      "unit": "report",
+      "shot": "one",
+      "frames": 48
+    },
+    {
+      "id": "09",
+      "unit": "gazette",
+      "shot": "pass2",
+      "frames": 48,
+      "layers": [
+        "report"
+      ]
+    },
+    {
+      "id": "10",
+      "unit": "report",
+      "shot": "three",
+      "frames": 24
+    },
+    {
+      "id": "11",
+      "unit": "gazette",
+      "shot": "pass3",
+      "frames": 36,
+      "layers": [
+        "report"
+      ]
+    },
+    {
+      "id": "12",
+      "unit": "report",
+      "shot": "four",
+      "frames": 12
+    },
+    {
+      "id": "13",
+      "unit": "gazette",
+      "shot": "pass4",
+      "frames": 24,
+      "layers": [
+        "report"
+      ]
+    },
+    {
+      "id": "14",
+      "unit": "gazette",
+      "shot": "pass5",
+      "frames": 24,
+      "layers": [
+        "report"
+      ]
+    },
+    {
+      "id": "15",
+      "unit": "gazette",
+      "shot": "pass6",
+      "frames": 24,
+      "layers": [
+        "report"
+      ]
+    },
+    {
+      "id": "16",
+      "unit": "gazette",
+      "shot": "pass7",
+      "frames": 24,
+      "layers": [
+        "report"
+      ]
+    },
+    {
+      "id": "17",
+      "unit": "beat",
+      "shot": "hush",
+      "frames": 108,
+      "layers": [
+        "report"
+      ]
+    },
+    {
+      "id": "18",
+      "unit": "report",
+      "shot": "quiet",
+      "frames": 72
+    },
+    {
+      "id": "19",
+      "unit": "gazette",
+      "shot": "bow",
+      "frames": 288
+    },
+    {
+      "id": "20",
+      "unit": "report",
+      "shot": "correction",
+      "frames": 180
+    },
+    {
+      "id": "21",
+      "unit": "beat",
+      "shot": "air",
+      "frames": 216,
+      "layers": [
+        "report"
+      ]
+    }
+  ],
+  "audio_unit": "dub",
+  "source_folders": [
+    "wire",
+    "wing"
+  ],
+  "include": [
+    "report/keys.csv",
+    "dub/type-cues.csv"
+  ]
+}

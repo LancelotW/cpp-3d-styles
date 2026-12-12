@@ -1,0 +1,143 @@
+{
+  "title": "Second Impression",
+  "size": [
+    1920,
+    1280
+  ],
+  "fps": 24,
+  "crf": 16.5,
+  "grade": {
+    "grain": 1.95,
+    "bloom": 0.036,
+    "fall": 0.058,
+    "soft": 0.065
+  },
+  "units": {
+    "print": {
+      "grain": 1.06,
+      "bloom": 0,
+      "fall": 0.017,
+      "soft": 0.025,
+      "black": 0
+    },
+    "awake": {
+      "grain": 1.06,
+      "bloom": 0,
+      "fall": 0.017,
+      "soft": 0.025,
+      "black": 0
+    }
+  },
+  "shots": [
+    {
+      "id": "01",
+      "unit": "room",
+      "shot": "edition",
+      "frames": 168,
+      "grain_start": 0
+    },
+    {
+      "id": "02",
+      "unit": "studio",
+      "shot": "reject",
+      "frames": 120,
+      "grain_start": 168
+    },
+    {
+      "id": "04",
+      "unit": "regret",
+      "shot": "regret",
+      "frames": 384,
+      "grain_start": 480
+    },
+    {
+      "id": "05",
+      "unit": "studio",
+      "shot": "tension",
+      "frames": 144,
+      "grain_start": 672
+    },
+    {
+      "id": "06",
+      "unit": "awake",
+      "shot": "stain",
+      "frames": 168,
+      "grain_start": 816
+    },
+    {
+      "id": "07",
+      "unit": "awake",
+      "shot": "answer",
+      "frames": 168,
+      "grain_start": 984
+    },
+    {
+      "id": "08",
+      "unit": "print",
+      "shot": "invitation",
+      "frames": 192,
+      "grain_start": 1152
+    },
+    {
+      "id": "09",
+      "unit": "print",
+      "shot": "dance",
+      "frames": 288,
+      "grain_start": 1344
+    },
+    {
+      "id": "10",
+      "unit": "print",
+      "shot": "air",
+      "frames": 216,
+      "grain_start": 1632
+    },
+    {
+      "id": "11",
+      "unit": "print",
+      "shot": "settle",
+      "frames": 168,
+      "grain_start": 1848
+    },
+    {
+      "id": "12",
+      "unit": "studio",
+      "shot": "spare",
+      "frames": 168,
+      "grain_start": 2016
+    },
+    {
+      "id": "13",
+      "unit": "studio",
+      "shot": "sign",
+      "frames": 120,
+      "grain_start": 2184
+    },
+    {
+      "id": "14",
+      "unit": "studio",
+      "shot": "encore",
+      "frames": 144,
+      "grain_start": 2304
+    },
+    {
+      "id": "15",
+      "unit": "room",
+      "shot": "line",
+      "frames": 144,
+      "grain_start": 2448
+    },
+    {
+      "id": "16",
+      "unit": "print",
+      "shot": "title",
+      "frames": 96,
+      "raw": true,
+      "grain_start": 2592
+    }
+  ],
+  "audio_unit": "breath",
+  "source_folders": [
+    "accident"
+  ]
+}
