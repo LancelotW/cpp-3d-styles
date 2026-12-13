@@ -49,6 +49,27 @@ Already have a look in mind? Pick a clip in the [viewer](https://cpp-3d-styles.p
 - **[Code to Video (C++) skill](skills/code-to-video-cpp/SKILL.md)** guides the agent through choosing a style, adapting the code and reviewing the film. [Download the skill (33 MB)](https://github.com/petergpt/cpp-3d-styles/releases/download/v1.0.0/code-to-video-cpp.zip) to attach it to a chat.
 - **[Style library](https://cpp-3d-styles.petergostev.chatgpt.site/)** lets you watch all 630 films and copy their recipes. [Download the offline library (1.1 GB)](https://github.com/petergpt/cpp-3d-styles/releases/download/v1.0.0/cpp-3d-styles.zip) to keep the films, skill and source code together.
 
+## Use as an Antigravity Plugin
+
+This repository ships a native Antigravity [plugin manifest](plugin.json) exposing the `code-to-video-cpp` skill (adapted for Antigravity's native subagent review via `invoke_subagent`, multimodal `view_file` video/audio inspection, and `ffprobe`).
+
+- **Install with Antigravity CLI:**
+  ```bash
+  agy plugin install https://github.com/LancelotW/cpp-3d-styles
+  ```
+- **Or install globally by cloning into your config directory:**
+  ```bash
+  git clone --depth=1 https://github.com/LancelotW/cpp-3d-styles ~/.gemini/config/plugins/cpp-3d-styles
+  ```
+- **Or register per-workspace** in `.agents/plugins.json`:
+  ```json
+  {
+    "entries": [
+      { "path": "/path/to/cpp-3d-styles" }
+    ]
+  }
+  ```
+
 [Agent instructions](AGENTS.md) · [Render a frame yourself](docs/maintainers.md#render-a-frame-yourself)
 
 ## Licence

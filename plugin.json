@@ -1,0 +1,28 @@
+{
+  "name": "cpp-3d-styles",
+  "displayName": "C++ 3D Styles (Code to Video)",
+  "version": "1.0.0",
+  "description": "Browse 630 procedural C++ 3D visual styles, extract working C++ renderers, and direct, animate, render, and review original 3D films in Antigravity.",
+  "category": "Creative & Media",
+  "keywords": [
+    "cpp",
+    "3d",
+    "video",
+    "film",
+    "rendering",
+    "animation",
+    "procedural",
+    "raytracing"
+  ],
+  "suggestedPrompts": [
+    "Find 3 C++ 3D styles for a rainy night street with neon reflections and recommend one",
+    "Show style #503 and extract an editable C++ study project into ./study-503",
+    "Make a 12-second C++ 3D film about the last ferry leaving a rainy pier"
+  ],
+  "author": {
+    "name": "Peter Gostev (adapted for Antigravity)"
+  },
+  "homepage": "https://cpp-3d-styles.petergostev.chatgpt.site/",
+  "repository": "https://github.com/LancelotW/cpp-3d-styles",
+  "license": "MIT"
+}
